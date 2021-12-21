@@ -2,12 +2,13 @@
 
 Aiming to see what degree of control we have to generate and upload content.
 
+### TOPICS:
+* [About Power Our People](docs/PowerOurPeople.md)
+* [About Language](docs/Language.md)
+
+* [About Wantware](docs/Wantware.md)
+* [About Essence](docs/Essence.md)
+* [About Powers](docs/Powers.md)
+
+
 ![Sim0 Logo](Sim0_Logo.jpg)
-
-
-[About Power Our People](PowerOurPeople.md)
-[About Language](Language.md)
-
-[About Wantware](Wantware.md)
-[About Essence](Essence.md)
-[About Powers](Powers.md)
